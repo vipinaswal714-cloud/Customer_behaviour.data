@@ -131,14 +131,23 @@ The cleaned data was queried in MySQL to answer 10 business questions:
 
 #	Business question	Output
 1	Revenue by gender: total revenue from male vs female customers	Revenue per gender
+
 2	High-spending discount users: customers who used a discount but spent more than the average purchase amount	Customer list
+
 3	Highest rated products: top 5 products by average review rating	Top 5 list
+
 4	Shipping type: average purchase amount for Standard vs Express shipping	Average per type
+
 5	Subscription value: average spend and total revenue, subscribers vs non-subscribers	Comparison table
+
 6	Discount-dependent products: top 5 products with the highest % of purchases using a discount	Top 5 list
+
 7	Customer loyalty: segment customers into New, Returning and Loyal by previous purchases, with a count per segment	Segment counts
+
 8	Best sellers: top 3 most purchased products within each category	Top 3 per category
+
 9	Repeat buyers: customers with more than 5 previous purchases and whether they subscribe	Repeat buyer list
+
 10	Age-group revenue: revenue contribution of each age group	Revenue per group
 
 Example queries (table and column names assume the cleaned schema, so adjust them to yours):
